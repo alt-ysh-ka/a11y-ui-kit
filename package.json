@@ -1,0 +1,22 @@
+{
+  "name": "a11y-ui-kit",
+  "version": "0.1.0",
+  "description": "Accessible design system starter with tokens, UI components, and demo landing page.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": ["design-system", "accessibility", "ui-kit", "css", "frontend", "open-source"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "latest",
+    "eslint": "latest",
+    "prettier": "latest",
+    "vite": "latest"
+  }
+}
