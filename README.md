@@ -108,3 +108,18 @@ Contributions are welcome. Please read [CONTRIBUTING.md](./CONTRIBUTING.md) befo
 ## License
 
 MIT © Contributors
+## Why this project matters
+
+Many beginner developers can build a page, but they often struggle with creating interfaces that are clean, reusable, responsive, and accessible.
+
+A11y UI Kit solves this problem by providing a simple open-source starter kit for building accessible web interfaces.
+
+This project helps developers:
+
+- build interfaces faster
+- learn accessibility practices
+- reuse clean UI patterns
+- contribute to open source
+- improve real-world frontend skills
+
+Accessibility is not optional — it is a basic requirement for modern web interfaces.              
